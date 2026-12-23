@@ -1,0 +1,25 @@
+{
+  "rows": 1000,
+  "missing": {
+    "Order ID": 0,
+    "Product Name": 0,
+    "Category": 0,
+    "Price (INR)": 0,
+    "Quantity Sold": 0,
+    "Total Sales (INR)": 0,
+    "Order Date": 0,
+    "Payment Method": 0,
+    "Customer Rating": 0
+  },
+  "duplicates": 0,
+  "outliers": {
+    "Price (INR)": 0,
+    "Quantity Sold": 0,
+    "Total Sales (INR)": 9,
+    "Customer Rating": 0
+  },
+  "invalid_core": 0,
+  "unrated": 0,
+  "corrected": 0,
+  "retained": 1000
+}
