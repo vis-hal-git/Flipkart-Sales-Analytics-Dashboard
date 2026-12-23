@@ -1,0 +1,15 @@
+Open Flipkart.pbip in a current Windows Power BI Desktop installation.
+Keep the Report and SemanticModel folders beside the project file.
+If Desktop prompts for a preview feature, enable Power BI Project and PBIR
+in Options > Preview features and restart Desktop.
+Select Home > Refresh to populate the imported tables on first open.
+The embedded snapshot requires no network access or local CSV paths.
+With filters cleared, check 1,000 orders, 3,097 units and INR 75,213,112.74.
+Page two distinguishes partial source months from complete months.
+The four filters are shared across the two pages.
+Choose File > Save As and select Power BI file (.pbix) for a single file.
+
+The model contains a snapshot. Refresh reads that snapshot again.
+To update it from new processed CSVs, run python -m src.powerbi in the
+original analytics repository. Back up any manual report edits first
+because that command regenerates the report definitions.

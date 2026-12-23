@@ -1,0 +1,80 @@
+{
+  "name": "Flipkart Sales | White",
+  "dataColors": [
+    "#2563EB",
+    "#008678",
+    "#E59619",
+    "#8054CC",
+    "#DA526D",
+    "#0987AD",
+    "#485C89",
+    "#AB517F"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#172B49",
+  "tableAccent": "#2563EB",
+  "good": "#007B61",
+  "neutral": "#B76B00",
+  "bad": "#C53750",
+  "maximum": "#2563EB",
+  "center": "#88BAF9",
+  "minimum": "#EBF4FF",
+  "textClasses": {
+    "title": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 14,
+      "color": "#172B49"
+    },
+    "label": {
+      "fontFace": "Segoe UI",
+      "fontSize": 11,
+      "color": "#354965"
+    },
+    "callout": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 28,
+      "color": "#172B49"
+    }
+  },
+  "visualStyles": {
+    "page": {
+      "*": {
+        "background": [
+          {
+            "color": {
+              "solid": {
+                "color": "#FFFFFF"
+              }
+            },
+            "transparency": 0
+          }
+        ],
+        "outspace": [
+          {
+            "color": {
+              "solid": {
+                "color": "#FFFFFF"
+              }
+            },
+            "transparency": 0
+          }
+        ]
+      }
+    },
+    "*": {
+      "*": {
+        "background": [
+          {
+            "show": true,
+            "color": {
+              "solid": {
+                "color": "#FFFFFF"
+              }
+            },
+            "transparency": 0
+          }
+        ]
+      }
+    }
+  }
+}
